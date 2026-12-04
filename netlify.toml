@@ -1,0 +1,7 @@
+[build]
+  publish = "ritual-coloreando-corazones"
+
+[[headers]]
+  for = "/*.mp3"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

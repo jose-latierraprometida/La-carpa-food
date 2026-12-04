@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ritual Coloreando Corazones</title>
+<meta name="description" content="Meditación guiada y ritual Coloreando Corazones, por A Solaz By Susy.">
+<meta property="og:title" content="Ritual Coloreando Corazones · A Solaz">
+<meta property="og:description" content="Una meditación guiada de 24 minutos para volver a llenar el corazón de color.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion, hushed and tender: a meditation page
+   IDEA   a coloring page: an outlined heart that fills with watercolor as you listen
+   PICTURE the large heart, which is also the player; color rises with the audio's progress
+   COLOUR white ground, deep rose ink, watercolor washes of rose, peach, sky and sage
+   TYPE   Fraunces (soft serif) + Nunito Sans
+   LAYOUT laptop: heart left, title and controls right; phone: title, heart, controls */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1d1418);--ink:light-dark(#4a1d2e,#f6e7ec);--soft:light-dark(#7a5563,#c9aab5);--rose:#e8607d;--peach:#f6a97a;--sky:#8cc3e3;--sage:#9cc9a5;--wash:light-dark(#fdf0f3,#2a1c22);--line:light-dark(#ecd3db,#4a3039)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,5.4vw,56px)}
+h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:18px}
+h3{font-size:21px;margin-bottom:6px}
+p{margin:0 0 14px}
+a{color:var(--rose)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1140px;margin:0 auto}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px max(5vw,16px);max-width:1240px;margin:0 auto}
+.brand{font-family:Fraunces,Georgia,serif;font-size:20px;color:var(--ink);text-decoration:none}
+.top a.home{font-size:15px;color:var(--soft);text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;max-width:1140px;margin:0 auto;padding:8px max(5vw,16px) clamp(36px,5vw,64px)}
+.heart{position:relative;width:100%;max-width:520px;aspect-ratio:1/0.92;justify-self:center}
+.heart svg{width:100%;height:100%;display:block;overflow:visible}
+.heart .beat{transform-origin:50% 55%}
+.playing .heart .beat{animation:breathe 8s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1)}45%{transform:scale(1.035)}}
+@media(prefers-reduced-motion:reduce){.playing .heart .beat{animation:none}}
+.bigplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-46%);width:92px;height:92px;border-radius:50%;border:0;background:var(--bg);color:var(--rose);box-shadow:0 6px 24px rgba(74,29,46,.18);cursor:pointer;display:grid;place-items:center}
+.bigplay:focus-visible,.btn:focus-visible,input[type=range]:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.bigplay svg{width:36px;height:36px}
+.intro .by{color:var(--soft);font-size:16px;margin:14px 0 18px}
+.intro .lead{font-size:19px;max-width:30em}
+.player{margin-top:26px;padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--wash)}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.btn{min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px "Nunito Sans",sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.btn.main{background:var(--rose);border-color:var(--rose);color:#fff;padding:0 22px}
+.btn:hover{border-color:var(--rose)}
+.times{display:flex;justify-content:space-between;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums;margin-top:4px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;margin:12px 0 0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--rose) var(--p,0%),var(--line) var(--p,0%))}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:var(--line)}
+input[type=range]::-moz-range-progress{height:6px;border-radius:3px;background:var(--rose)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--rose);border:3px solid var(--bg);margin-top:-7px}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--rose);border:3px solid var(--bg)}
+.note{font-size:14px;color:var(--soft);margin:12px 0 0}
+.wash{background:var(--wash)}
+.prep{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px}
+.prep .ic{width:52px;height:52px;margin-bottom:12px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:26px;max-width:760px}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;align-items:start}
+.dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-family:Fraunces,serif;font-size:22px;color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.sample{font-size:14px;color:var(--soft);font-style:italic;margin-top:20px}
+blockquote{margin:0;padding:22px 26px;border-radius:18px;background:var(--bg);border:1px solid var(--line);font-family:Fraunces,serif;font-size:22px;line-height:1.35}
+footer{padding:36px max(5vw,16px);text-align:center;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}.hero{gap:12px}.hero .heart{order:2;max-width:380px;margin-block:6px}.hero .intro{display:contents}.intro h1,.intro .by{order:1}.intro .by{margin:0}.player{order:3;margin-top:0}.intro .lead{order:4;font-size:18px;margin-top:10px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="https://www.asolaz.com">A Solaz</a>
+  <a class="home" href="#ritual">Sobre el ritual</a>
+</header>
+
+<main id="app">
+<section class="hero">
+  <div class="heart" aria-hidden="false">
+    <svg viewBox="0 0 400 368" role="img" aria-label="Corazón que se llena de color mientras escuchas">
+      <defs>
+        <clipPath id="hc"><path id="hp" d="M200 352C120 296 18 226 18 132C18 70 64 24 122 24C158 24 186 42 200 72C214 42 242 24 278 24C336 24 382 70 382 132C382 226 280 296 200 352Z"/></clipPath>
+        <radialGradient id="g1"><stop offset="0" stop-color="#e8607d" stop-opacity=".95"/><stop offset="1" stop-color="#e8607d" stop-opacity="0"/></radialGradient>
+        <radialGradient id="g2"><stop offset="0" stop-color="#f6a97a" stop-opacity=".95"/><stop offset="1" stop-color="#f6a97a" stop-opacity="0"/></radialGradient>
+        <radialGradient id="g3"><stop offset="0" stop-color="#8cc3e3" stop-opacity=".9"/><stop offset="1" stop-color="#8cc3e3" stop-opacity="0"/></radialGradient>
+        <radialGradient id="g4"><stop offset="0" stop-color="#9cc9a5" stop-opacity=".9"/><stop offset="1" stop-color="#9cc9a5" stop-opacity="0"/></radialGradient>
+        <radialGradient id="g5"><stop offset="0" stop-color="#f3d36b" stop-opacity=".85"/><stop offset="1" stop-color="#f3d36b" stop-opacity="0"/></radialGradient>
+        <clipPath id="rise"><rect id="level" x="0" y="368" width="400" height="368"/></clipPath>
+      </defs>
+      <g class="beat">
+        <use href="#hp" fill="var(--wash)"/>
+        <g clip-path="url(#hc)"><g clip-path="url(#rise)" id="blobs"></g></g>
+        <use href="#hp" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
+      </g>
+    </svg>
+    <button class="bigplay" id="bigplay" aria-label="Reproducir meditación">
+      <svg viewBox="0 0 24 24" id="bigicon"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+    </button>
+  </div>
+
+  <div class="intro">
+    <h1>Ritual Coloreando Corazones</h1>
+    <p class="by">Meditación guiada por Susy · A Solaz · 24 minutos</p>
+    <p class="lead">Una pausa para volver a ti y devolverle el color a tu corazón. Mientras escuchas, el corazón se va pintando: cuando termine la meditación, estará completo.</p>
+
+    <div class="player" id="player">
+      <audio id="au" src="meditacion-coloreando-corazones.mp3" preload="metadata"></audio>
+      <div class="row">
+        <button class="btn main" id="play">Escuchar</button>
+        <button class="btn" id="back" aria-label="Retroceder 15 segundos">− 15 s</button>
+        <button class="btn" id="fwd" aria-label="Adelantar 15 segundos">+ 15 s</button>
+      </div>
+      <input type="range" id="seek" min="0" max="1448" step="1" value="0" aria-label="Posición de la meditación">
+      <div class="times"><span id="cur">0:00</span><span id="dur">24:08</span></div>
+      <p class="note" id="resume" hidden></p>
+    </div>
+  </div>
+</section>
+
+<section class="band wash">
+  <div class="wrap">
+    <h2>Antes de empezar</h2>
+    <div class="prep">
+      <div>
+        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#8cc3e3" opacity=".35"/><path d="M14 30a12 12 0 0 1 24 0" fill="none" stroke="#4a1d2e" stroke-width="2.5"/><rect x="11" y="29" width="7" height="11" rx="3" fill="#e8607d"/><rect x="34" y="29" width="7" height="11" rx="3" fill="#e8607d"/></svg>
+        <h3>Busca un lugar tranquilo</h3>
+        <p>Un rincón donde nadie te interrumpa durante 24 minutos. Si puedes, usa audífonos.</p>
+      </div>
+      <div>
+        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#9cc9a5" opacity=".35"/><path d="M12 36h28M18 36c0-6 3-10 8-10s8 4 8 10" fill="none" stroke="#4a1d2e" stroke-width="2.5" stroke-linecap="round"/><circle cx="26" cy="18" r="5" fill="#f6a97a"/></svg>
+        <h3>Ponte cómodo</h3>
+        <p>Siéntate con la espalda recta o recuéstate. Afloja la ropa y deja las manos descansar.</p>
+      </div>
+      <div>
+        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#f6a97a" opacity=".35"/><path d="M26 39c-6-4-12-8-12-14a6 6 0 0 1 12-2a6 6 0 0 1 12 2c0 6-6 10-12 14z" fill="#e8607d"/></svg>
+        <h3>Llega con una intención</h3>
+        <p>Antes de dar play, piensa en qué quieres sentir o soltar hoy. No hace falta escribirlo: basta con tenerlo presente.</p>
+      </div>
+      <div>
+        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#f3d36b" opacity=".4"/><path d="M15 37l14-22 4 3-14 22-6 2z" fill="#8cc3e3" stroke="#4a1d2e" stroke-width="2" stroke-linejoin="round"/></svg>
+        <h3>Ten colores a mano</h3>
+        <p>Lápices, crayones o marcadores y una hoja. Te servirán para cerrar el ritual al final.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ritual">
+  <div class="wrap two">
+    <div>
+      <h2>El ritual</h2>
+      <p>Coloreando Corazones es una invitación a mirar hacia adentro con ternura. A veces el corazón se queda en gris: por el cansancio, por una pérdida, por la prisa de los días. Este ritual es un espacio para reconocer cómo estás y volver a llenarte de color, poco a poco y sin exigencias.</p>
+      <p>No hay una forma correcta de hacerlo. Si te distraes, vuelve a la voz. Si llega una emoción, déjala pasar. Lo importante es regalarte este rato.</p>
+    </div>
+    <ol class="steps">
+      <li><span class="dot" style="background:#8cc3e3">1</span><div><h3>Llegar</h3><p>Respiras, sueltas el cuerpo y te das cuenta de cómo estás en este momento.</p></div></li>
+      <li><span class="dot" style="background:#e8607d">2</span><div><h3>Mirar el corazón</h3><p>Con la guía de la voz, imaginas tu corazón y notas qué colores tiene hoy y cuáles le faltan.</p></div></li>
+      <li><span class="dot" style="background:#f6a97a">3</span><div><h3>Colorear</h3><p>Llevas a tu corazón los colores que necesitas: calma, alegría, fuerza, amor propio.</p></div></li>
+      <li><span class="dot" style="background:#9cc9a5">4</span><div><h3>Cerrar</h3><p>Al terminar, toma tus colores y dibuja tu corazón como lo sentiste. Guárdalo como recordatorio.</p></div></li>
+    </ol>
+  </div>
+  <div class="wrap"><p class="sample">Texto provisional: Susy lo ajustará con la descripción exacta del ritual.</p></div>
+</section>
+</main>
+
+<footer>
+  <p>A Solaz By Susy · <a href="https://www.asolaz.com">asolaz.com</a></p>
+  <p>Esta meditación no reemplaza la atención médica o psicológica profesional.</p>
+</footer>
+
+<script>
+{
+const au=document.getElementById('au'),play=document.getElementById('play'),big=document.getElementById('bigplay'),bigicon=document.getElementById('bigicon'),seek=document.getElementById('seek'),cur=document.getElementById('cur'),dur=document.getElementById('dur'),level=document.getElementById('level'),resume=document.getElementById('resume'),blobs=document.getElementById('blobs');
+const KEY='acc-pos';
+const fmt=s=>{s=Math.max(0,Math.floor(s||0));const m=Math.floor(s/60),r=s%60;return m+':'+String(r).padStart(2,'0')};
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const gs=['g1','g2','g3','g4','g5'];let out='';
+for(let i=0;i<34;i++){const x=20+rnd()*360,y=20+rnd()*340,r=50+rnd()*70;out+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="url(#${gs[i%5]})"/>`}
+blobs.innerHTML=out;
+const PLAY='<path d="M8 5v14l11-7z" fill="currentColor"/>',PAUSE='<path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/>';
+const paint=()=>{const d=au.duration||1448,t=au.currentTime||0,p=Math.min(1,t/d);level.setAttribute('y',(368-368*p).toFixed(1));seek.max=Math.floor(d);seek.value=Math.floor(t);seek.style.setProperty('--p',(p*100)+'%');cur.textContent=fmt(t);dur.textContent=fmt(d)};
+const toggle=async()=>{try{if(au.paused){await au.play()}else{au.pause()}}catch(e){}};
+play.addEventListener('click',toggle);big.addEventListener('click',toggle);
+document.getElementById('back').addEventListener('click',()=>{au.currentTime=Math.max(0,au.currentTime-15);paint()});
+document.getElementById('fwd').addEventListener('click',()=>{au.currentTime=Math.min(au.duration||1448,au.currentTime+15);paint()});
+seek.addEventListener('input',()=>{au.currentTime=+seek.value;paint()});
+au.addEventListener('play',()=>{document.body.classList.add('playing');play.textContent='Pausar';bigicon.innerHTML=PAUSE;big.setAttribute('aria-label','Pausar meditación');resume.hidden=true});
+au.addEventListener('pause',()=>{document.body.classList.remove('playing');play.textContent='Continuar';bigicon.innerHTML=PLAY;big.setAttribute('aria-label','Continuar meditación')});
+au.addEventListener('ended',()=>{play.textContent='Escuchar de nuevo';try{localStorage.removeItem(KEY)}catch(e){}});
+au.addEventListener('timeupdate',()=>{paint();try{if(au.currentTime>10&&!au.ended)localStorage.setItem(KEY,String(Math.floor(au.currentTime)))}catch(e){}});
+au.addEventListener('loadedmetadata',()=>{let s=0;try{s=+localStorage.getItem(KEY)||0}catch(e){}if(s>10&&s<au.duration-10){au.currentTime=s;resume.textContent='Retomamos donde lo dejaste ('+fmt(s)+').';resume.hidden=false;play.textContent='Continuar'}paint()});
+paint();
+}
+</script>
+</body>
+</html>
