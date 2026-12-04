@@ -34,7 +34,7 @@ header.top{display:flex;justify-content:space-between;align-items:center;gap:12p
 .pill{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:999px;border:1.5px solid var(--wine);color:var(--wine);background:transparent;font:700 14px Archivo,sans-serif;font-stretch:110%;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;cursor:pointer}
 .pill.solid{background:var(--wine);color:#fff}
 .pill:hover{filter:brightness(1.08)}
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;max-width:1140px;margin:0 auto;padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(36px,5vw,64px)}
+.hero{box-sizing:content-box;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;max-width:1140px;margin:0 auto;padding:0 max(5vw,16px) clamp(36px,5vw,64px);scroll-margin-top:16px}
 .heart{position:relative;width:100%;max-width:520px;aspect-ratio:1/0.92;justify-self:center}
 .heart svg{width:100%;height:100%;display:block;overflow:visible}
 .heart .beat{transform-origin:50% 55%}
@@ -44,7 +44,7 @@ header.top{display:flex;justify-content:space-between;align-items:center;gap:12p
 .bigplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-46%);width:92px;height:92px;border-radius:50%;border:0;background:var(--wine);color:#fff;box-shadow:0 8px 22px rgba(123,29,39,.28);cursor:pointer;display:grid;place-items:center}
 .bigplay:focus-visible,.btn:focus-visible,.pill:focus-visible,input[type=range]:focus-visible{outline:3px solid #c0485a;outline-offset:3px}
 .bigplay svg{width:36px;height:36px}
-.intro .by{color:var(--soft);font-size:15px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin:16px 0 18px}
+.x-unused{color:var(--soft);font-size:15px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin:16px 0 18px}
 .intro .lead{font-size:19px;max-width:30em}
 .player{margin-top:26px;padding:22px;border:1px solid var(--line);background:var(--card)}
 .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -69,7 +69,11 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .sample{font-size:14px;color:var(--soft);font-style:italic;margin:24px 0 0}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
 footer{padding:36px max(5vw,16px);text-align:center;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
-@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}.hero{gap:12px}.hero .heart{order:2;max-width:380px;margin-block:6px}.hero .intro{display:contents}.intro h1,.intro .by{order:1}.intro .by{margin:0}.player{order:3;margin-top:0}.intro .lead{order:4;font-size:18px;margin-top:10px}.top .pill{padding:0 18px}.player{padding:18px}.btn{padding:0 12px}.btn.main{padding:0 18px;letter-spacing:.1em}}
+.opening{box-sizing:content-box;max-width:1140px;margin:0 auto;padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(24px,3vw,40px)}
+.opening .by{color:var(--soft);font-size:15px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin:16px 0 14px}
+.opening .lead{font-size:19px;max-width:38em;margin:0}
+.panel .cta{margin-top:30px}
+@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}.hero{gap:12px;padding-top:0}.hero .heart{order:2;max-width:380px;margin-block:6px}.hero .intro{display:contents}.intro h2{order:1;margin:0}.player{order:3;margin-top:0}.intro .lead{order:4;font-size:18px;margin-top:10px}.top .pill{padding:0 18px}.player{padding:18px}.btn{padding:0 12px}.btn.main{padding:0 18px;letter-spacing:.1em}}
 </style>
 </head>
 <body>
@@ -79,7 +83,42 @@ footer{padding:36px max(5vw,16px);text-align:center;color:var(--soft);font-size:
 </header>
 
 <main id="app">
-<section class="hero">
+<section class="opening">
+  <h1>Ritual Coloreando Corazones</h1>
+  <p class="by">Meditación guiada por Susy · A Solaz · 24 minutos</p>
+  <p class="lead">Una pausa para volver a ti y devolverle el color a tu corazón. Antes de escuchar, prepárate con estas recomendaciones.</p>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap panel">
+    <h2>Antes de empezar</h2>
+    <div class="prep">
+      <div>
+        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#9bb8d3" opacity=".35"/><path d="M14 30a12 12 0 0 1 24 0" fill="none" stroke="#7b1d27" stroke-width="2.5"/><rect x="11" y="29" width="7" height="11" rx="3" fill="#c0485a"/><rect x="34" y="29" width="7" height="11" rx="3" fill="#c0485a"/></svg>
+        <h3>Busca un lugar tranquilo</h3>
+        <p>Un espacio seguro donde nadie te interrumpa durante 24 minutos. Si puedes, usa audífonos.</p>
+      </div>
+      <div>
+        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#a9c4a0" opacity=".35"/><path d="M12 36h28M18 36c0-6 3-10 8-10s8 4 8 10" fill="none" stroke="#7b1d27" stroke-width="2.5" stroke-linecap="round"/><circle cx="26" cy="18" r="5" fill="#d9896a"/></svg>
+        <h3>Encuentra una posición de descanso</h3>
+        <p>Sentada o recostada, como tu cuerpo esté más cómodo. Durante la meditación cerrarás los ojos.</p>
+      </div>
+      <div>
+        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#d9896a" opacity=".35"/><path d="M26 39c-6-4-12-8-12-14a6 6 0 0 1 12-2a6 6 0 0 1 12 2c0 6-6 10-12 14z" fill="#c0485a"/></svg>
+        <h3>Llega sin exigencias</h3>
+        <p>No tienes que demostrar nada ni complacer a nadie. Por este rato, solo date permiso de existir.</p>
+      </div>
+      <div>
+        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#efc48a" opacity=".4"/><path d="M26 13l11 4v8c0 7-5 12-11 14c-6-2-11-7-11-14v-8z" fill="none" stroke="#7b1d27" stroke-width="2.5" stroke-linejoin="round"/><path d="M26 32c-3-2-6-4-6-7a3 3 0 0 1 6-1a3 3 0 0 1 6 1c0 3-3 5-6 7z" fill="#c0485a"/></svg>
+        <h3>Escúchala con cuidado</h3>
+        <p>Esta meditación toca temas de cuerpo, sexualidad y creencias aprendidas. Ve a tu ritmo y pausa cuando lo necesites.</p>
+      </div>
+    </div>
+    <div class="cta"><a class="pill solid" href="#escuchar">Estoy lista, ir a la meditación</a></div>
+  </div>
+</section>
+
+<section class="hero" id="escuchar">
   <div class="heart" aria-hidden="false">
     <svg viewBox="0 0 400 368" role="img" aria-label="Corazón que se llena de color mientras escuchas">
       <defs>
@@ -103,10 +142,8 @@ footer{padding:36px max(5vw,16px);text-align:center;color:var(--soft);font-size:
   </div>
 
   <div class="intro">
-    <h1>Ritual Coloreando Corazones</h1>
-    <p class="by">Meditación guiada por Susy · A Solaz · 24 minutos</p>
-    <p class="lead">Una pausa para volver a ti y devolverle el color a tu corazón. Mientras escuchas, el corazón se va pintando: cuando termine la meditación, estará completo.</p>
-
+    <h2>Cuando estés lista, da play</h2>
+    <p class="lead">Mientras escuchas, el corazón se va pintando: cuando termine la meditación, estará completo.</p>
     <div class="player" id="player">
       <audio id="au" src="meditacion-coloreando-corazones.mp3" preload="metadata"></audio>
       <div class="row">
@@ -117,34 +154,6 @@ footer{padding:36px max(5vw,16px);text-align:center;color:var(--soft);font-size:
       <input type="range" id="seek" min="0" max="1448" step="1" value="0" aria-label="Posición de la meditación">
       <div class="times"><span id="cur">0:00</span><span id="dur">24:08</span></div>
       <p class="note" id="resume" hidden></p>
-    </div>
-  </div>
-</section>
-
-<section class="band" style="padding-top:0">
-  <div class="wrap panel">
-    <h2>Antes de empezar</h2>
-    <div class="prep">
-      <div>
-        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#9bb8d3" opacity=".35"/><path d="M14 30a12 12 0 0 1 24 0" fill="none" stroke="#7b1d27" stroke-width="2.5"/><rect x="11" y="29" width="7" height="11" rx="3" fill="#c0485a"/><rect x="34" y="29" width="7" height="11" rx="3" fill="#c0485a"/></svg>
-        <h3>Busca un lugar tranquilo</h3>
-        <p>Un rincón donde nadie te interrumpa durante 24 minutos. Si puedes, usa audífonos.</p>
-      </div>
-      <div>
-        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#a9c4a0" opacity=".35"/><path d="M12 36h28M18 36c0-6 3-10 8-10s8 4 8 10" fill="none" stroke="#7b1d27" stroke-width="2.5" stroke-linecap="round"/><circle cx="26" cy="18" r="5" fill="#d9896a"/></svg>
-        <h3>Ponte cómodo</h3>
-        <p>Siéntate con la espalda recta o recuéstate. Afloja la ropa y deja las manos descansar.</p>
-      </div>
-      <div>
-        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#d9896a" opacity=".35"/><path d="M26 39c-6-4-12-8-12-14a6 6 0 0 1 12-2a6 6 0 0 1 12 2c0 6-6 10-12 14z" fill="#c0485a"/></svg>
-        <h3>Llega con una intención</h3>
-        <p>Antes de dar play, piensa en qué quieres sentir o soltar hoy. No hace falta escribirlo: basta con tenerlo presente.</p>
-      </div>
-      <div>
-        <svg class="ic" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="#efc48a" opacity=".4"/><path d="M15 37l14-22 4 3-14 22-6 2z" fill="#9bb8d3" stroke="#7b1d27" stroke-width="2" stroke-linejoin="round"/></svg>
-        <h3>Ten colores a mano</h3>
-        <p>Lápices, crayones o marcadores y una hoja. Te servirán para cerrar el ritual al final.</p>
-      </div>
     </div>
   </div>
 </section>
