@@ -18,18 +18,21 @@ body{font-family:Archivo,Arial,sans-serif;-webkit-print-color-adjust:exact;print
 .front{background:#f3e9e2;color:#2a1a1c}
 .band{position:absolute;left:0;right:0;top:0;height:58mm;background:#7b1d27}
 .band svg{position:absolute;right:0;bottom:0;width:50mm;height:46mm}
-.brand{position:absolute;left:11mm;top:11mm;font-stretch:125%;font-weight:900;font-size:9pt;letter-spacing:.06em;color:#ebd5cc}
+.brand img{height:8mm;width:auto}
+.brand{position:absolute;left:11mm;top:9mm;display:flex;align-items:center;gap:2.6mm;font-stretch:125%;font-weight:900;font-size:9pt;letter-spacing:.06em;color:#ebd5cc}
 .title{position:absolute;left:11mm;bottom:8mm;font-stretch:125%;font-weight:900;font-size:19pt;line-height:1;text-transform:uppercase;color:#f3e9e2}
 .msg{position:absolute;left:11mm;right:11mm;top:68mm;font-size:10.4pt;line-height:1.5;color:#3a2326}
 .msg p{margin-bottom:3.4mm}
 .msg .hi{font-weight:700;color:#7b1d27}
 .sign{position:absolute;left:11mm;right:11mm;bottom:11mm;display:flex;justify-content:space-between;align-items:flex-end;border-top:.3mm solid #dcc4bb;padding-top:3.5mm}
+.sig{display:flex;flex-direction:column;align-items:center;gap:.6mm}.sig img{height:5.2mm;width:auto}
 .sign b{font-stretch:125%;font-weight:900;font-size:10pt;color:#7b1d27;letter-spacing:.04em}
 .sign span{font-size:8pt;letter-spacing:.14em;text-transform:uppercase;color:#7b1d27;font-weight:700}
 .back{background:#7b1d27;color:#f3e9e2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.back .iso{height:19mm;width:auto;margin-bottom:5mm}.back .bys{height:8mm;width:auto;margin-top:2.5mm}
 .back .brand2{font-stretch:125%;font-weight:900;font-size:17pt;letter-spacing:.04em;color:#f3e9e2}
 .back .kick{margin-top:3mm;font-size:7.5pt;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:#ebd5cc}
-.qrbox{margin-top:11mm;width:44mm;height:44mm;background:#f3e9e2;border-radius:4mm;display:grid;place-items:center;padding:4mm}
+.qrbox{margin-top:9mm;width:44mm;height:44mm;background:#f3e9e2;border-radius:4mm;display:grid;place-items:center;padding:4mm}
 .qrph{width:100%;height:100%;border:.4mm dashed #7b1d27;border-radius:2mm;display:grid;place-items:center;color:#7b1d27;font-size:8pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .back .cap{margin-top:6mm;font-size:8.5pt;line-height:1.4;color:#f3e9e2;max-width:60mm}
 .back .url{position:absolute;bottom:12mm;font-size:8pt;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#ebd5cc}
@@ -37,7 +40,7 @@ body{font-family:Archivo,Arial,sans-serif;-webkit-print-color-adjust:exact;print
 
 <section class="page front">
   <div class="band">
-    <div class="brand">A SOLAZ</div>
+    <div class="brand"><img src="logo-isotipo-lino.png" alt="">A SOLAZ</div>
     <svg viewBox="0 0 200 184" aria-hidden="true">
       <defs><path id="bird" d="M0 0c6-5 12-6 16-2c4-4 10-3 16 2c-6-2-11-1-16 4c-5-5-10-6-16-4z"/></defs>
       <circle cx="150" cy="184" r="70" fill="none" stroke="#ebd5cc" stroke-opacity=".9" stroke-width="2.2"/>
@@ -59,12 +62,13 @@ body{font-family:Archivo,Arial,sans-serif;-webkit-print-color-adjust:exact;print
     <p>Estamos felices de acompañarte en este camino.</p>
   </div>
 
-  <div class="sign"><b>A SOLAZ</b><span>www.asolaz.com</span></div>
+  <div class="sign"><div class="sig"><b>A SOLAZ</b><img src="logo-bysusy-vino.png" alt="By Susy"></div><span>www.asolaz.com</span></div>
 </section>
 
 <section class="page back">
+  <img class="iso" src="logo-isotipo-lino.png" alt="">
   <div class="brand2">A SOLAZ</div>
-  <div class="kick">Nadie nace aprendida</div>
+  <img class="bys" src="logo-bysusy-lino.png" alt="By Susy">
   <div class="qrbox"><div class="qrph" id="qr">Código QR</div></div>
   <p class="cap">Escanéame y sigue tu ritual</p>
   <div class="url">www.asolaz.com</div>
