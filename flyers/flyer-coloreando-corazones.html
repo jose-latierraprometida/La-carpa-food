@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=1080">
+<title>Flyer Coloreando Corazones</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  hushed, cinematic poster for a healing meditation, in A Solaz identity
+   IDEA   the stadium of the mind at night: crowds with glowing mics, one warm spotlight on you
+   PICTURE stadium bowl with silhouettes and red mic lights, spotlight cone, a heart blooming in color
+   COLOUR deep wine night, linen type, mic red, warm amber/rose light
+   TYPE   Archivo expanded 900 caps + Archivo
+   LAYOUT 1080x1350: title top, scene middle, details and QR bottom */
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1350px;background:#3a0c13}
+body{position:relative;overflow:hidden;font-family:Archivo,Arial,sans-serif;color:#f3e9e2}
+svg.scene{position:absolute;inset:0;width:1080px;height:1350px}
+.top{position:absolute;left:80px;right:80px;top:76px}
+.brand{font-stretch:125%;font-weight:900;font-size:30px;letter-spacing:.04em}
+.kick{margin-top:54px;font-weight:700;font-stretch:110%;font-size:22px;letter-spacing:.28em;text-transform:uppercase;color:#ebd5cc}
+h1{margin-top:16px;font-stretch:125%;font-weight:900;font-size:92px;line-height:.98;letter-spacing:.005em;text-transform:uppercase;color:#f3e9e2}
+.bottom{position:absolute;left:80px;right:80px;bottom:76px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.claim{font-stretch:115%;font-weight:900;font-size:44px;line-height:1.05;text-transform:uppercase;color:#fff}
+.desc{margin-top:18px;font-size:25px;line-height:1.4;color:#ebd5cc;max-width:600px}
+.meta{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+.chip{border:2px solid #ebd5cc;border-radius:999px;padding:10px 22px;font-weight:700;font-stretch:110%;font-size:18px;letter-spacing:.16em;text-transform:uppercase;color:#f3e9e2}
+.qr{background:#f3e9e2;border-radius:22px;padding:20px 20px 14px;text-align:center;color:#7b1d27}
+.qr svg{width:190px;height:190px;display:block}
+.qr p{margin-top:10px;font-weight:800;font-stretch:115%;font-size:16px;letter-spacing:.14em;text-transform:uppercase}
+</style></head><body>
+<svg class="scene" viewBox="0 0 1080 1350" aria-hidden="true">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#7b1d27"/><stop offset=".55" stop-color="#4c1019"/><stop offset="1" stop-color="#22070c"/></radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2c4" stop-opacity=".0"/><stop offset=".25" stop-color="#ffe2c4" stop-opacity=".22"/><stop offset="1" stop-color="#ffd7b0" stop-opacity=".5"/></linearGradient>
+    <radialGradient id="pool" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd9b8" stop-opacity=".85"/><stop offset="1" stop-color="#ffd9b8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="mic" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff5a6a"/><stop offset=".35" stop-color="#e8304a" stop-opacity=".7"/><stop offset="1" stop-color="#e8304a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="w1"><stop offset="0" stop-color="#e86a7e"/><stop offset="1" stop-color="#e86a7e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="w2"><stop offset="0" stop-color="#f2a27a"/><stop offset="1" stop-color="#f2a27a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="w3"><stop offset="0" stop-color="#f4cf8e"/><stop offset="1" stop-color="#f4cf8e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="w4"><stop offset="0" stop-color="#a9c8e0"/><stop offset="1" stop-color="#a9c8e0" stop-opacity="0"/></radialGradient>
+    <clipPath id="hc"><path d="M540 860C488 824 424 780 424 718C424 678 454 648 492 648C515 648 532 660 540 678C548 660 565 648 588 648C626 648 656 678 656 718C656 780 592 824 540 860Z"/></clipPath>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22070c" stop-opacity="0"/><stop offset="1" stop-color="#1a0509" stop-opacity=".95"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="stands"></g>
+  <ellipse cx="540" cy="905" rx="330" ry="92" fill="#2a0a10"/>
+  <ellipse cx="540" cy="905" rx="330" ry="92" fill="none" stroke="#ebd5cc" stroke-opacity=".25" stroke-width="2"/>
+  <ellipse cx="540" cy="905" rx="150" ry="40" fill="none" stroke="#ebd5cc" stroke-opacity=".18" stroke-width="2"/>
+  <polygon points="500,0 580,0 690,912 390,912" fill="url(#beam)"/>
+  <ellipse cx="540" cy="910" rx="170" ry="34" fill="url(#pool)"/>
+  <g transform="translate(0,-34)"><g clip-path="url(#hc)" opacity=".95">
+    <circle cx="480" cy="700" r="110" fill="url(#w1)"/><circle cx="610" cy="690" r="100" fill="url(#w2)"/>
+    <circle cx="540" cy="800" r="110" fill="url(#w3)"/><circle cx="620" cy="790" r="80" fill="url(#w4)"/><circle cx="460" cy="780" r="80" fill="url(#w2)"/>
+  </g>
+  <path d="M540 860C488 824 424 780 424 718C424 678 454 648 492 648C515 648 532 660 540 678C548 660 565 648 588 648C626 648 656 678 656 718C656 780 592 824 540 860Z" fill="none" stroke="#fff3e8" stroke-width="3"/></g>
+  <g fill="#1d0609">
+    <circle cx="540" cy="866" r="9"/><path d="M531 878h18l4 30h-26z"/>
+  </g>
+  <rect y="980" width="1080" height="370" fill="url(#fade)"/>
+</svg>
+
+<div class="top">
+  <div class="brand">A SOLAZ</div>
+  <div class="kick">Meditación guiada</div>
+  <h1>Ritual<br>Coloreando<br>Corazones</h1>
+</div>
+
+<div class="bottom">
+  <div>
+    <div class="claim">Recupera tu<br>propia voz</div>
+    <p class="desc">Suelta las creencias que aprendiste sobre tu cuerpo y tu sexualidad, y vuelve a darte permiso de existir.</p>
+    <div class="meta"><span class="chip">24 minutos</span><span class="chip">By Susy</span></div>
+  </div>
+  <div class="qr"><svg viewBox="0 0 29 29"><path d="M0,0H1V1H0zM1,0H2V1H1zM2,0H3V1H2zM3,0H4V1H3zM4,0H5V1H4zM5,0H6V1H5zM6,0H7V1H6zM10,0H11V1H10zM18,0H19V1H18zM20,0H21V1H20zM22,0H23V1H22zM23,0H24V1H23zM24,0H25V1H24zM25,0H26V1H25zM26,0H27V1H26zM27,0H28V1H27zM28,0H29V1H28zM0,1H1V2H0zM6,1H7V2H6zM8,1H9V2H8zM11,1H12V2H11zM20,1H21V2H20zM22,1H23V2H22zM28,1H29V2H28zM0,2H1V3H0zM2,2H3V3H2zM3,2H4V3H3zM4,2H5V3H4zM6,2H7V3H6zM8,2H9V3H8zM10,2H11V3H10zM14,2H15V3H14zM16,2H17V3H16zM20,2H21V3H20zM22,2H23V3H22zM24,2H25V3H24zM25,2H26V3H25zM26,2H27V3H26zM28,2H29V3H28zM0,3H1V4H0zM2,3H3V4H2zM3,3H4V4H3zM4,3H5V4H4zM6,3H7V4H6zM8,3H9V4H8zM9,3H10V4H9zM12,3H13V4H12zM13,3H14V4H13zM14,3H15V4H14zM16,3H17V4H16zM17,3H18V4H17zM20,3H21V4H20zM22,3H23V4H22zM24,3H25V4H24zM25,3H26V4H25zM26,3H27V4H26zM28,3H29V4H28zM0,4H1V5H0zM2,4H3V5H2zM3,4H4V5H3zM4,4H5V5H4zM6,4H7V5H6zM10,4H11V5H10zM12,4H13V5H12zM13,4H14V5H13zM16,4H17V5H16zM18,4H19V5H18zM19,4H20V5H19zM20,4H21V5H20zM22,4H23V5H22zM24,4H25V5H24zM25,4H26V5H25zM26,4H27V5H26zM28,4H29V5H28zM0,5H1V6H0zM6,5H7V6H6zM9,5H10V6H9zM10,5H11V6H10zM11,5H12V6H11zM12,5H13V6H12zM13,5H14V6H13zM14,5H15V6H14zM16,5H17V6H16zM18,5H19V6H18zM22,5H23V6H22zM28,5H29V6H28zM0,6H1V7H0zM1,6H2V7H1zM2,6H3V7H2zM3,6H4V7H3zM4,6H5V7H4zM5,6H6V7H5zM6,6H7V7H6zM8,6H9V7H8zM10,6H11V7H10zM12,6H13V7H12zM14,6H15V7H14zM16,6H17V7H16zM18,6H19V7H18zM20,6H21V7H20zM22,6H23V7H22zM23,6H24V7H23zM24,6H25V7H24zM25,6H26V7H25zM26,6H27V7H26zM27,6H28V7H27zM28,6H29V7H28zM8,7H9V8H8zM11,7H12V8H11zM20,7H21V8H20zM0,8H1V9H0zM6,8H7V9H6zM8,8H9V9H8zM10,8H11V9H10zM12,8H13V9H12zM13,8H14V9H13zM14,8H15V9H14zM17,8H18V9H17zM20,8H21V9H20zM21,8H22V9H21zM22,8H23V9H22zM25,8H26V9H25zM26,8H27V9H26zM27,8H28V9H27zM1,9H2V10H1zM2,9H3V10H2zM4,9H5V10H4zM7,9H8V10H7zM10,9H11V10H10zM11,9H12V10H11zM12,9H13V10H12zM14,9H15V10H14zM15,9H16V10H15zM18,9H19V10H18zM19,9H20V10H19zM23,9H24V10H23zM24,9H25V10H24zM26,9H27V10H26zM27,9H28V10H27zM0,10H1V11H0zM2,10H3V11H2zM4,10H5V11H4zM6,10H7V11H6zM7,10H8V11H7zM11,10H12V11H11zM12,10H13V11H12zM15,10H16V11H15zM17,10H18V11H17zM18,10H19V11H18zM20,10H21V11H20zM22,10H23V11H22zM23,10H24V11H23zM24,10H25V11H24zM3,11H4V12H3zM4,11H5V12H4zM9,11H10V12H9zM11,11H12V12H11zM12,11H13V12H12zM14,11H15V12H14zM16,11H17V12H16zM21,11H22V12H21zM24,11H25V12H24zM25,11H26V12H25zM0,12H1V13H0zM2,12H3V13H2zM3,12H4V13H3zM4,12H5V13H4zM5,12H6V13H5zM6,12H7V13H6zM10,12H11V13H10zM11,12H12V13H11zM16,12H17V13H16zM18,12H19V13H18zM20,12H21V13H20zM22,12H23V13H22zM23,12H24V13H23zM28,12H29V13H28zM2,13H3V14H2zM3,13H4V14H3zM4,13H5V14H4zM5,13H6V14H5zM7,13H8V14H7zM14,13H15V14H14zM15,13H16V14H15zM16,13H17V14H16zM19,13H20V14H19zM20,13H21V14H20zM22,13H23V14H22zM23,13H24V14H23zM24,13H25V14H24zM27,13H28V14H27zM28,13H29V14H28zM1,14H2V15H1zM2,14H3V15H2zM6,14H7V15H6zM10,14H11V15H10zM12,14H13V15H12zM15,14H16V15H15zM17,14H18V15H17zM21,14H22V15H21zM22,14H23V15H22zM25,14H26V15H25zM26,14H27V15H26zM2,15H3V16H2zM3,15H4V16H3zM4,15H5V16H4zM5,15H6V16H5zM7,15H8V16H7zM9,15H10V16H9zM10,15H11V16H10zM14,15H15V16H14zM19,15H20V16H19zM20,15H21V16H20zM21,15H22V16H21zM22,15H23V16H22zM23,15H24V16H23zM26,15H27V16H26zM28,15H29V16H28zM5,16H6V17H5zM6,16H7V17H6zM12,16H13V17H12zM13,16H14V17H13zM14,16H15V17H14zM15,16H16V17H15zM16,16H17V17H16zM17,16H18V17H17zM18,16H19V17H18zM20,16H21V17H20zM25,16H26V17H25zM26,16H27V17H26zM0,17H1V18H0zM2,17H3V18H2zM4,17H5V18H4zM5,17H6V18H5zM14,17H15V18H14zM15,17H16V18H15zM16,17H17V18H16zM19,17H20V18H19zM20,17H21V18H20zM22,17H23V18H22zM23,17H24V18H23zM24,17H25V18H24zM26,17H27V18H26zM27,17H28V18H27zM28,17H29V18H28zM0,18H1V19H0zM1,18H2V19H1zM3,18H4V19H3zM6,18H7V19H6zM7,18H8V19H7zM10,18H11V19H10zM13,18H14V19H13zM14,18H15V19H14zM15,18H16V19H15zM18,18H19V19H18zM19,18H20V19H19zM20,18H21V19H20zM21,18H22V19H21zM22,18H23V19H22zM24,18H25V19H24zM25,18H26V19H25zM28,18H29V19H28zM0,19H1V20H0zM2,19H3V20H2zM3,19H4V20H3zM4,19H5V20H4zM5,19H6V20H5zM7,19H8V20H7zM8,19H9V20H8zM11,19H12V20H11zM16,19H17V20H16zM21,19H22V20H21zM22,19H23V20H22zM0,20H1V21H0zM2,20H3V21H2zM6,20H7V21H6zM8,20H9V21H8zM15,20H16V21H15zM17,20H18V21H17zM20,20H21V21H20zM21,20H22V21H21zM22,20H23V21H22zM23,20H24V21H23zM24,20H25V21H24zM26,20H27V21H26zM27,20H28V21H27zM28,20H29V21H28zM8,21H9V22H8zM9,21H10V22H9zM10,21H11V22H10zM12,21H13V22H12zM13,21H14V22H13zM14,21H15V22H14zM15,21H16V22H15zM18,21H19V22H18zM19,21H20V22H19zM20,21H21V22H20zM24,21H25V22H24zM25,21H26V22H25zM0,22H1V23H0zM1,22H2V23H1zM2,22H3V23H2zM3,22H4V23H3zM4,22H5V23H4zM5,22H6V23H5zM6,22H7V23H6zM9,22H10V23H9zM11,22H12V23H11zM13,22H14V23H13zM14,22H15V23H14zM15,22H16V23H15zM19,22H20V23H19zM20,22H21V23H20zM22,22H23V23H22zM24,22H25V23H24zM25,22H26V23H25zM26,22H27V23H26zM0,23H1V24H0zM6,23H7V24H6zM9,23H10V24H9zM13,23H14V24H13zM15,23H16V24H15zM16,23H17V24H16zM19,23H20V24H19zM20,23H21V24H20zM24,23H25V24H24zM27,23H28V24H27zM0,24H1V25H0zM2,24H3V25H2zM3,24H4V25H3zM4,24H5V25H4zM6,24H7V25H6zM11,24H12V25H11zM13,24H14V25H13zM16,24H17V25H16zM18,24H19V25H18zM19,24H20V25H19zM20,24H21V25H20zM21,24H22V25H21zM22,24H23V25H22zM23,24H24V25H23zM24,24H25V25H24zM25,24H26V25H25zM27,24H28V25H27zM0,25H1V26H0zM2,25H3V26H2zM3,25H4V26H3zM4,25H5V26H4zM6,25H7V26H6zM9,25H10V26H9zM10,25H11V26H10zM13,25H14V26H13zM15,25H16V26H15zM16,25H17V26H16zM19,25H20V26H19zM20,25H21V26H20zM23,25H24V26H23zM25,25H26V26H25zM26,25H27V26H26zM28,25H29V26H28zM0,26H1V27H0zM2,26H3V27H2zM3,26H4V27H3zM4,26H5V27H4zM6,26H7V27H6zM9,26H10V27H9zM10,26H11V27H10zM12,26H13V27H12zM13,26H14V27H13zM14,26H15V27H14zM15,26H16V27H15zM17,26H18V27H17zM18,26H19V27H18zM21,26H22V27H21zM22,26H23V27H22zM23,26H24V27H23zM24,26H25V27H24zM25,26H26V27H25zM26,26H27V27H26zM27,26H28V27H27zM0,27H1V28H0zM6,27H7V28H6zM9,27H10V28H9zM11,27H12V28H11zM12,27H13V28H12zM13,27H14V28H13zM15,27H16V28H15zM18,27H19V28H18zM19,27H20V28H19zM21,27H22V28H21zM24,27H25V28H24zM25,27H26V28H25zM26,27H27V28H26zM28,27H29V28H28zM0,28H1V29H0zM1,28H2V29H1zM2,28H3V29H2zM3,28H4V29H3zM4,28H5V29H4zM5,28H6V29H5zM6,28H7V29H6zM8,28H9V29H8zM9,28H10V29H9zM13,28H14V29H13zM14,28H15V29H14zM17,28H18V29H17zM18,28H19V29H18zM19,28H20V29H19zM23,28H24V29H23zM24,28H25V29H24zM26,28H27V29H26z" fill="#7b1d27"/></svg><p>Escúchala aquí</p></div>
+</div>
+
+<script>
+{
+const g=document.getElementById('stands');let seed=11;const r=()=>(seed=seed*16807%2147483647)/2147483647;
+let out='';const cx=540,cy=905;
+for(let row=0;row<9;row++){
+  const rx=380+row*62,ry=112+row*44,n=46+row*12,size=7+row*1.1;
+  for(let i=0;i<n;i++){
+    const a=Math.PI+(i+.5)/n*Math.PI; // upper half
+    const x=cx+Math.cos(a)*rx+(r()-.5)*6,y=cy+Math.sin(a)*ry+(r()-.5)*4;
+    if(y<520||x<-20||x>1100)continue;
+    if(Math.abs(x-cx)<70&&y>560)continue;
+    const t=.25+row*.05;
+    out+=`<g opacity="${(0.55+r()*.35).toFixed(2)}"><circle cx="${x.toFixed(1)}" cy="${(y-size*1.5).toFixed(1)}" r="${(size*.55).toFixed(1)}" fill="#160407"/><rect x="${(x-size*.6).toFixed(1)}" y="${(y-size).toFixed(1)}" width="${(size*1.2).toFixed(1)}" height="${(size*1.5).toFixed(1)}" rx="${(size*.4).toFixed(1)}" fill="#160407"/></g>`;
+    if(r()<.07){out+=`<circle cx="${(x+size*.9).toFixed(1)}" cy="${(y-size*.6).toFixed(1)}" r="${(size*1.6).toFixed(1)}" fill="url(#mic)"/><circle cx="${(x+size*.9).toFixed(1)}" cy="${(y-size*.6).toFixed(1)}" r="${(size*.28).toFixed(1)}" fill="#ffd0d5"/>`}
+  }
+}
+g.innerHTML=out;
+}
+</script>
+</body></html>
