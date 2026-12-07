@@ -83,7 +83,7 @@ slides.append(product(3,'Receta para encender sin prisa','A fuego lento',
 slides.append(product(4,'Si la llama es contigo','Cocina para una',
  'Para conocer tu cuerpo a solas, sin prisa y sin presión.',
  'cocina-para-una.webp',['HyperBullet, bala vibradora con app','Lubricante piel sensible Elixir · 250 ml','Frequency, vibrador líquido Elixir','Vela para masajes + limpiador de obsequio'],
- '$ 173.781','$ 58.643','La receta impresa incluida',kit='Una receta A Solaz: el kit con todo para disfrutarte.'))
+ '$ 173.781','$ 58.643','Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit con todo para disfrutarte.'))
 # 5 a papaya puesta
 slides.append(product(5,'Para encenderla entre dos','A papaya puesta',
  'Para dos mujeres que quieren explorar juntas, sin guion.',
