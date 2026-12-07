@@ -31,40 +31,13 @@ def product(n,tag,title,who,img,items,price,save,note,foot='',kit=''):
 slides=[]
 # 1 cover
 slides.append(f'''<section class="slide cover">
-<svg class="scene" viewBox="0 0 1080 1350" aria-hidden="true">
- <defs>
-  <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffcf87" stop-opacity=".55"/><stop offset=".35" stop-color="#e8743b" stop-opacity=".22"/><stop offset="1" stop-color="#460e20" stop-opacity="0"/></radialGradient>
-  <radialGradient id="core" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#fff8e6"/><stop offset=".45" stop-color="#ffd27a"/><stop offset=".8" stop-color="#f08a3c"/><stop offset="1" stop-color="#d9532b" stop-opacity=".0"/></radialGradient>
-  <linearGradient id="wax" x1="0" x2="1"><stop offset="0" stop-color="#c9b3a6"/><stop offset=".35" stop-color="#f4ece4"/><stop offset=".6" stop-color="#fbf4ee"/><stop offset="1" stop-color="#b89f92"/></linearGradient>
-  <linearGradient id="waxlit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a6" stop-opacity=".75"/><stop offset=".4" stop-color="#ffd9a6" stop-opacity="0"/></linearGradient>
-  <radialGradient id="floor" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb978" stop-opacity=".35"/><stop offset="1" stop-color="#ffb978" stop-opacity="0"/></radialGradient>
- </defs>
- <rect width="1080" height="1350" fill="#2b0812"/>
- <circle cx="540" cy="880" r="640" fill="url(#glow)"/>
- <g id="bokeh"></g>
- <g transform="translate(540 1230) scale(.8) translate(-540 -1230)">
- <ellipse cx="540" cy="1215" rx="330" ry="46" fill="url(#floor)"/>
- <ellipse cx="540" cy="1196" rx="150" ry="22" fill="#1a0409" opacity=".7"/>
- <path d="M410 760 Q410 742 430 738 L650 738 Q670 742 670 760 L670 1180 Q670 1200 540 1200 Q410 1200 410 1180 Z" fill="url(#wax)"/>
- <path d="M410 760 Q410 742 430 738 L650 738 Q670 742 670 760 L670 1180 Q670 1200 540 1200 Q410 1200 410 1180 Z" fill="url(#waxlit)"/>
- <ellipse cx="540" cy="752" rx="130" ry="22" fill="#fff6ee"/>
- <ellipse cx="540" cy="754" rx="112" ry="15" fill="#f3d9bf"/>
- <path d="M452 756 q-4 40 6 70 q8 22 -2 40 q-6 14 4 30" fill="none" stroke="#fffaf4" stroke-width="13" stroke-linecap="round" opacity=".9"/>
- <path d="M626 758 q6 30 -2 52 q-6 18 4 30" fill="none" stroke="#fffaf4" stroke-width="11" stroke-linecap="round" opacity=".8"/>
- <path d="M540 752 l0 -30" stroke="#2a1a14" stroke-width="5" stroke-linecap="round"/>
- <g class="flame">
-  <path d="M540 470 C560 560 604 610 604 668 C604 708 576 730 540 730 C504 730 476 708 476 668 C476 610 520 560 540 470Z" fill="url(#core)"/>
-  <path d="M540 590 C550 630 572 650 572 680 C572 700 558 714 540 714 C522 714 508 700 508 680 C508 650 530 630 540 590Z" fill="#fffdf6" opacity=".95"/>
-  <ellipse cx="540" cy="718" rx="12" ry="8" fill="#7aa6d9" opacity=".7"/>
- </g>
- </g>
-</svg>
+<img class="photo" src="img/vela-portada.jpg" alt=""><div class="shade"></div>
 <div class="cover-top">
   <div class="logo">{svg("isotipo",58,C)}{svg("asolaz",22,C)}</div>
 </div>
 <div class="cover-text">
   <p class="kick">7 de diciembre · Noche de velitas</p>
-  <h1>Hoy es día de encender la llama…</h1>
+  <h1>Hoy es día de<br>encender la llama…</h1>
   <p class="sub">y no hablo solo de la vela.</p>
 </div>
 <div class="swipe">Desliza y prende la tuya →</div>
@@ -124,12 +97,15 @@ body{background:#777;font-family:Archivo,Arial,sans-serif}
 .count{font-weight:700;font-stretch:110%;font-size:22px;letter-spacing:.14em}
 h1,h2,h3{font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:1}
 /* cover */
-.cover .scene{position:absolute;inset:0}
-.cover-text{position:absolute;left:72px;right:72px;top:180px;color:#f4ece4}
-.kick{font-weight:700;font-stretch:110%;font-size:24px;letter-spacing:.24em;text-transform:uppercase;color:#ffcf9a}
-.cover h1{margin-top:20px;font-size:78px;line-height:1.02;color:#f4ece4}
-.sub{margin-top:22px;font-size:44px;font-style:italic;font-weight:400;color:#ffd9b0}
-.swipe{position:absolute;right:72px;bottom:64px;font-weight:700;font-stretch:110%;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:#ebd5cc}
+.cover{background:#0b0806}
+.cover .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,5,4,.72) 0%,rgba(8,5,4,.25) 34%,rgba(8,5,4,0) 55%,rgba(8,5,4,.45) 100%)}
+.cover-text{position:absolute;left:0;right:0;top:190px;text-align:center;color:#f4ece4}
+.kick{font-weight:400;font-size:20px;letter-spacing:.42em;text-transform:uppercase;color:rgba(244,236,228,.7)}
+.cover h1{margin:34px auto 0;max-width:820px;font-size:60px;font-weight:300;font-stretch:100%;text-transform:none;line-height:1.15;letter-spacing:-.01em;color:#f4ece4}
+.sub{margin-top:18px;font-size:30px;font-style:italic;font-weight:300;color:rgba(244,236,228,.75)}
+.swipe{position:absolute;left:0;right:0;bottom:64px;text-align:center;font-weight:400;font-size:18px;letter-spacing:.36em;text-transform:uppercase;color:rgba(244,236,228,.65)}
+.cover .cover-top{justify-content:center}
 /* product */
 .light{background:#f4ece4;color:#2b1418}
 .tag{position:absolute;left:72px;top:160px;display:inline-flex;align-items:center;gap:12px;padding:12px 24px;border-radius:999px;background:#460e20;color:#f4ece4;font-weight:700;font-stretch:110%;font-size:21px;letter-spacing:.14em;text-transform:uppercase}
@@ -165,7 +141,7 @@ h1,h2,h3{font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:
 .sign{position:absolute;left:0;right:0;bottom:70px;display:flex;justify-content:center}
 '''
 html=f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Carrusel Día de velitas</title>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,400..900;1,100..125,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,100..900;1,100..125,100..400&display=swap" rel="stylesheet">
 <style>
 /* VOICE  warm, playful, intimate; A Solaz brand on every slide
    IDEA   Colombian Día de velitas: one lit candle becomes the thread through the recipes
@@ -175,7 +151,6 @@ html=f'''<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Carru
    LAYOUT 1080x1350 Instagram portrait slides, same header, tag, title, photo, price grid */
 {css}</style></head><body>
 {"".join(slides)}
-<script>{{let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;let o="";for(let i=0;i<26;i++){{const x=80+r()*920,y=600+r()*600,rr=6+r()*26;o+=`<circle cx="${{x.toFixed(0)}}" cy="${{y.toFixed(0)}}" r="${{rr.toFixed(0)}}" fill="#ffcf87" opacity="${{(0.05+r()*0.14).toFixed(2)}}"/>`}}document.getElementById("bokeh").innerHTML=o;}}</script>
 </body></html>'''
 (here/'carrusel.html').write_text(html)
 print('ok')
