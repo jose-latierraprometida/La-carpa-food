@@ -70,7 +70,7 @@ slides.append(f'''<section class="slide light">
 <p class="who">Dos pequeños para empezar con masajes y juego, a cualquier ritmo. Incluye sorpresas en la caja.</p>
 <div class="duo">
   <div class="card"><div class="pic sq"><img src="img/oleo.webp" alt=""></div><h3>Óleo bifásico Elixir</h3><p>Uso externo, solo para masaje.</p><b>$ 30.800</b></div>
-  <div class="card"><div class="pic sq"><img src="img/sab-caliente.webp" alt=""></div><h3>Lubricante saborizado sensación caliente</h3><p>Gel íntimo con efecto de calor. Eliges sabor y tamaño.</p><b>Desde $ 15.600</b></div>
+  <div class="card"><div class="pic sq"><img src="img/sab-caliente.webp" alt=""></div><h3>Lubricante saborizado sensación caliente</h3><p>Gel íntimo con efecto de calor. Eliges sabor y tamaño.</p><b>Desde $ 16.900</b></div>
 </div>
 </section>''')
 # 7 close
