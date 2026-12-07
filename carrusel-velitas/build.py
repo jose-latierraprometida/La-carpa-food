@@ -10,7 +10,6 @@ def head(n,dark=False):
     col=C if dark else W
     return f'''<div class="head">
   <div class="logo">{svg("isotipo",58,col)}{svg("asolaz",22,col)}</div>
-  <div class="count" style="color:{col}">{n}/7</div>
 </div>'''
 FLAME='<svg class="fl" viewBox="0 0 20 28"><path d="M10 1c2 6 8 9 8 16a8 8 0 0 1-16 0c0-4 2-6 4-8c0 3 1 5 3 5c-1-5 0-9 1-13z" fill="#e8743b"/><path d="M10 12c1 3 4 5 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4c0 1 1 2 2 2c-1-2 0-4 0-6z" fill="#ffd27a"/></svg>'
 def product(n,tag,title,who,img,items,price,save,note,foot=''):
@@ -61,7 +60,6 @@ slides.append(f'''<section class="slide cover">
 </svg>
 <div class="cover-top">
   <div class="logo">{svg("isotipo",58,C)}{svg("asolaz",22,C)}</div>
-  <div class="count" style="color:#ebd5cc">1/7</div>
 </div>
 <div class="cover-text">
   <p class="kick">7 de diciembre · Día de velitas</p>
@@ -103,7 +101,7 @@ slides.append(f'''<section class="slide light">
 </section>''')
 # 7 close
 slides.append(f'''<section class="slide close">
-<div class="head"><div class="logo">{svg("isotipo",58,C)}{svg("asolaz",22,C)}</div><div class="count" style="color:#ebd5cc">7/7</div></div>
+<div class="head"><div class="logo">{svg("isotipo",58,C)}{svg("asolaz",22,C)}</div></div>
 <div class="closebody">
   <div class="box"><img src="img/caja-sello.jpg" alt=""></div>
   <div class="ct">
