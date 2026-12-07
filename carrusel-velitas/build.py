@@ -63,15 +63,15 @@ slides.append(f'''<section class="slide cover">
   <div class="logo">{svg("isotipo",58,C)}{svg("asolaz",22,C)}</div>
 </div>
 <div class="cover-text">
-  <p class="kick">7 de diciembre · Día de velitas</p>
+  <p class="kick">7 de diciembre · Noche de velitas</p>
   <h1>Hoy es día de encender la llama…</h1>
   <p class="sub">y no hablo solo de la vela.</p>
 </div>
-<div class="swipe">Desliza →</div>
+<div class="swipe">Desliza y prende la tuya →</div>
 </section>''')
 # 2 vela
 slides.append(product(2,'Empieza por aquí','La vela que se enciende en la piel',
- 'Vela de masaje con aroma amaderado: la enciendes, la dejas derretir y el masaje empieza con calma.',
+ 'Cómo se usa: préndela 10 minutos, apágala, prueba la cera en el dorso de la mano y viértela sobre la piel.',
  'vela.webp',['Vela para masajes corporales Elixir','Aroma amaderado · 30 g','Para un ritual a solas o para dos'],
  '$ 38.200','', 'Incluye sorpresas en la caja'))
 # 3 a fuego lento
@@ -83,7 +83,7 @@ slides.append(product(3,'Receta para encender sin prisa','A fuego lento',
 slides.append(product(4,'Si la llama es contigo','Cocina para una',
  'Para conocer tu cuerpo a solas, sin prisa y sin presión.',
  'cocina-para-una.webp',['HyperBullet, bala vibradora con app','Lubricante piel sensible Elixir · 250 ml','Frequency, vibrador líquido Elixir','Vela para masajes + limpiador de obsequio'],
- '$ 173.781','','Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit con todo para disfrutarte.'))
+ '$ 173.781','','Envío gratis<br>Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit con todo para disfrutarte.'))
 # 5 a papaya puesta
 slides.append(product(5,'Para encenderla entre dos','A papaya puesta',
  'Para dos mujeres que quieren explorar juntas, sin guion.',
@@ -96,7 +96,7 @@ slides.append(f'''<section class="slide light">
 <h2>Calor que se comparte</h2>
 <p class="who">Dos pequeños para empezar con masajes y juego, a cualquier ritmo. Incluye sorpresas en la caja.</p>
 <div class="duo">
-  <div class="card"><div class="pic sq"><img src="img/oleo.webp" alt=""></div><h3>Óleo bifásico Elixir</h3><p>Óleo de masaje de uso externo. No se usa con condón.</p><b>$ 30.800</b></div>
+  <div class="card"><div class="pic sq"><img src="img/oleo.webp" alt=""></div><h3>Óleo bifásico Elixir</h3><p>Uso externo, solo para masaje.</p><b>$ 30.800</b></div>
   <div class="card"><div class="pic sq"><img src="img/sab-caliente.webp" alt=""></div><h3>Lubricante saborizado sensación caliente</h3><p>Gel íntimo con efecto de calor. Eliges sabor y tamaño.</p><b>Desde $ 15.600</b></div>
 </div>
 </section>''')
@@ -109,7 +109,7 @@ slides.append(f'''<section class="slide close">
     <h2>¿No sabes cuál es tu receta?</h2>
     <p>Responde unas preguntas y te decimos cuál es la tuya. Gratis y sin dejar tu correo.</p>
     <div class="cta">Encuentra tu receta en asolaz.com</div>
-    <ul class="trust"><li>Incluye sorpresas en la caja</li><li>Envíos discretos a todo Colombia</li><li>Llega en caja de repostería, sin marca por fuera</li></ul>
+    <ul class="trust"><li>Incluye sorpresas en la caja</li><li>Envío gratis desde $ 120.000</li><li>Envíos discretos a todo Colombia</li><li>Llega en caja de repostería, sin marca por fuera</li></ul>
   </div>
 </div>
 <div class="sign">{svg("bysusy",64,C)}</div>
