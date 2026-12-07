@@ -73,12 +73,12 @@ slides.append(f'''<section class="slide cover">
 slides.append(product(2,'Empieza por aquí','La vela que se enciende en la piel',
  'Vela de masaje con aroma amaderado: la enciendes, la dejas derretir y el masaje empieza con calma.',
  'vela.webp',['Vela para masajes corporales Elixir','Aroma amaderado · 30 g','Para un ritual a solas o para dos'],
- '$ 38.200','', 'IVA incluido'))
+ '$ 38.200','', 'Incluye sorpresas en la caja'))
 # 3 a fuego lento
 slides.append(product(3,'Receta para encender sin prisa','A fuego lento',
  'Para quien tiene curiosidad por explorar el deseo a su ritmo, sin obligaciones.',
  'a-fuego-lento.webp',['Vela para masajes Elixir, amaderada','Óleo bifásico Elixir · 150 ml','Triple Tip, vibrador externo Camtoyz'],
- '$ 129.650','$ 41.422','Envío gratis',kit='Una receta A Solaz: el kit para encender el deseo sin prisa.'))
+ '$ 129.650','$ 41.422','Envío gratis<br>Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit para encender el deseo sin prisa.'))
 # 4 cocina para una
 slides.append(product(4,'Si la llama es contigo','Cocina para una',
  'Para conocer tu cuerpo a solas, sin prisa y sin presión.',
@@ -88,13 +88,13 @@ slides.append(product(4,'Si la llama es contigo','Cocina para una',
 slides.append(product(5,'Para encenderla entre dos','A papaya puesta',
  'Para dos mujeres que quieren explorar juntas, sin guion.',
  'a-papaya-puesta.webp',['5 Play, bala vibradora 5 en 1 CamToyz','Lubricante íntimo natural Elixir · 100 ml','Frequency, vibrador líquido Elixir','Limpiador de juguetes de obsequio'],
- '$ 160.080','$ 51.912','Envío gratis',kit='Una receta A Solaz: el kit con todo para explorar entre dos.'))
+ '$ 160.080','$ 51.912','Envío gratis<br>Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit con todo para explorar entre dos.'))
 # 6 detalles para dos
 slides.append(f'''<section class="slide light">
 {head(6)}
 <div class="tag">{FLAME}Detalles para encenderla en pareja</div>
 <h2>Calor que se comparte</h2>
-<p class="who">Dos pequeños para empezar con masajes y juego, a cualquier ritmo.</p>
+<p class="who">Dos pequeños para empezar con masajes y juego, a cualquier ritmo. Incluye sorpresas en la caja.</p>
 <div class="duo">
   <div class="card"><div class="pic sq"><img src="img/oleo.webp" alt=""></div><h3>Óleo bifásico Elixir</h3><p>Óleo de masaje de uso externo. No se usa con condón.</p><b>$ 30.800</b></div>
   <div class="card"><div class="pic sq"><img src="img/sab-caliente.webp" alt=""></div><h3>Lubricante saborizado sensación caliente</h3><p>Gel íntimo con efecto de calor. Eliges sabor y tamaño.</p><b>Desde $ 15.600</b></div>
@@ -109,7 +109,7 @@ slides.append(f'''<section class="slide close">
     <h2>¿No sabes cuál es tu receta?</h2>
     <p>Responde unas preguntas y te decimos cuál es la tuya. Gratis y sin dejar tu correo.</p>
     <div class="cta">Encuentra tu receta en asolaz.com</div>
-    <ul class="trust"><li>Envíos discretos a todo Colombia</li><li>Llega en caja de repostería, sin marca por fuera</li></ul>
+    <ul class="trust"><li>Incluye sorpresas en la caja</li><li>Envíos discretos a todo Colombia</li><li>Llega en caja de repostería, sin marca por fuera</li></ul>
   </div>
 </div>
 <div class="sign">{svg("bysusy",64,C)}</div>
@@ -146,7 +146,7 @@ h1,h2,h3{font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:
 .price{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
 .price b{font-stretch:115%;font-weight:900;font-size:56px;color:#460e20;white-space:nowrap}
 .save{background:#c0485a;color:#fff;border-radius:999px;padding:8px 18px;font-weight:700;font-size:21px;white-space:nowrap}
-.note{font-size:20px;color:#6f5a5c;white-space:nowrap}
+.note{font-size:20px;line-height:1.35;color:#6f5a5c;white-space:nowrap;text-align:right}
 .duo{position:absolute;left:72px;right:72px;top:500px;bottom:64px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
 .card{background:#fff;border-radius:28px;padding:24px 24px 28px;display:flex;flex-direction:column}
 .pic.sq{position:relative;left:auto;right:auto;top:auto;height:auto;aspect-ratio:1;border-radius:18px}
