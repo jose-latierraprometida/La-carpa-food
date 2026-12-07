@@ -78,17 +78,17 @@ slides.append(product(2,'Empieza por aquí','La vela que se enciende en la piel'
 slides.append(product(3,'Receta para encender sin prisa','A fuego lento',
  'Para quien tiene curiosidad por explorar el deseo a su ritmo, sin obligaciones.',
  'a-fuego-lento.webp',['Vela para masajes Elixir, amaderada','Óleo bifásico Elixir · 150 ml','Triple Tip, vibrador externo Camtoyz'],
- '$ 129.650','$ 41.422','Envío gratis<br>Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit para encender el deseo sin prisa.'))
+ '$ 129.650','','Envío gratis<br>Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit para encender el deseo sin prisa.'))
 # 4 cocina para una
 slides.append(product(4,'Si la llama es contigo','Cocina para una',
  'Para conocer tu cuerpo a solas, sin prisa y sin presión.',
  'cocina-para-una.webp',['HyperBullet, bala vibradora con app','Lubricante piel sensible Elixir · 250 ml','Frequency, vibrador líquido Elixir','Vela para masajes + limpiador de obsequio'],
- '$ 173.781','$ 58.643','Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit con todo para disfrutarte.'))
+ '$ 173.781','','Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit con todo para disfrutarte.'))
 # 5 a papaya puesta
 slides.append(product(5,'Para encenderla entre dos','A papaya puesta',
  'Para dos mujeres que quieren explorar juntas, sin guion.',
  'a-papaya-puesta.webp',['5 Play, bala vibradora 5 en 1 CamToyz','Lubricante íntimo natural Elixir · 100 ml','Frequency, vibrador líquido Elixir','Limpiador de juguetes de obsequio'],
- '$ 160.080','$ 51.912','Envío gratis<br>Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit con todo para explorar entre dos.'))
+ '$ 160.080','','Envío gratis<br>Incluye sorpresas en la caja',kit='Una receta A Solaz: el kit con todo para explorar entre dos.'))
 # 6 detalles para dos
 slides.append(f'''<section class="slide light">
 {head(6)}
