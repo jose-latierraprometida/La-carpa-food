@@ -12,13 +12,14 @@ def head(n,dark=False):
   <div class="logo">{svg("isotipo",58,col)}{svg("asolaz",22,col)}</div>
 </div>'''
 FLAME='<svg class="fl" viewBox="0 0 20 28"><path d="M10 1c2 6 8 9 8 16a8 8 0 0 1-16 0c0-4 2-6 4-8c0 3 1 5 3 5c-1-5 0-9 1-13z" fill="#e8743b"/><path d="M10 12c1 3 4 5 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4c0 1 1 2 2 2c-1-2 0-4 0-6z" fill="#ffd27a"/></svg>'
-def product(n,tag,title,who,img,items,price,save,note,foot=''):
+def product(n,tag,title,who,img,items,price,save,note,foot='',kit=''):
     li=''.join(f'<li>{i}</li>' for i in items)
     sv=f'<span class="save">Ahorras {save}</span>' if save else ''
     return f'''<section class="slide light">
 {head(n)}
 <div class="tag">{FLAME}{tag}</div>
 <h2>{title}</h2>
+{f'<p class="kit">{kit}</p>' if kit else ''}
 <p class="who">{who}</p>
 <div class="pic"><img src="img/{img}" alt=""></div>
 <div class="info">
@@ -77,17 +78,17 @@ slides.append(product(2,'Empieza por aquí','La vela que se enciende en la piel'
 slides.append(product(3,'Receta para encender sin prisa','A fuego lento',
  'Para quien tiene curiosidad por explorar el deseo a su ritmo, sin obligaciones.',
  'a-fuego-lento.webp',['Vela para masajes Elixir, amaderada','Óleo bifásico Elixir · 150 ml','Triple Tip, vibrador externo Camtoyz'],
- '$ 129.650','$ 41.422','Envío gratis'))
+ '$ 129.650','$ 41.422','Envío gratis',kit='Una receta A Solaz: el kit para encender el deseo sin prisa.'))
 # 4 cocina para una
 slides.append(product(4,'Si la llama es contigo','Cocina para una',
  'Para conocer tu cuerpo a solas, sin prisa y sin presión.',
  'cocina-para-una.webp',['HyperBullet, bala vibradora con app','Lubricante piel sensible Elixir · 250 ml','Frequency, vibrador líquido Elixir','Vela para masajes + limpiador de obsequio'],
- '$ 173.781','$ 58.643','La receta impresa incluida'))
+ '$ 173.781','$ 58.643','La receta impresa incluida',kit='Una receta A Solaz: el kit con todo para disfrutarte.'))
 # 5 a papaya puesta
 slides.append(product(5,'Para encenderla entre dos','A papaya puesta',
  'Para dos mujeres que quieren explorar juntas, sin guion.',
  'a-papaya-puesta.webp',['5 Play, bala vibradora 5 en 1 CamToyz','Lubricante íntimo natural Elixir · 100 ml','Frequency, vibrador líquido Elixir','Limpiador de juguetes de obsequio'],
- '$ 160.080','$ 51.912','Envío gratis'))
+ '$ 160.080','$ 51.912','Envío gratis',kit='Una receta A Solaz: el kit con todo para explorar entre dos.'))
 # 6 detalles para dos
 slides.append(f'''<section class="slide light">
 {head(6)}
@@ -134,7 +135,8 @@ h1,h2,h3{font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:
 .tag{position:absolute;left:72px;top:160px;display:inline-flex;align-items:center;gap:12px;padding:12px 24px;border-radius:999px;background:#460e20;color:#f4ece4;font-weight:700;font-stretch:110%;font-size:21px;letter-spacing:.14em;text-transform:uppercase}
 .fl{width:20px;height:28px}
 .light h2{position:absolute;left:72px;right:72px;top:236px;font-size:64px;color:#460e20}
-.who{position:absolute;left:72px;right:72px;top:390px;font-size:29px;line-height:1.35;color:#4a2a30;max-width:880px}
+.kit{position:absolute;left:72px;right:72px;top:322px;font-size:27px;line-height:1.3;font-weight:700;color:#c0485a}
+.who{position:absolute;left:72px;right:72px;top:402px;font-size:29px;line-height:1.35;color:#4a2a30;max-width:880px}
 .pic{position:absolute;left:72px;right:72px;top:500px;height:560px;border-radius:28px;overflow:hidden;background:#fff}
 .pic img{width:100%;height:100%;object-fit:cover}
 .info{position:absolute;left:72px;right:72px;bottom:64px;height:220px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
