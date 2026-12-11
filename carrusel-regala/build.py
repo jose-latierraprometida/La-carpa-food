@@ -22,7 +22,7 @@ def product(tag,title,line,img,items,price,note=''):
 </section>'''
 slides=[]
 slides.append(f'''<section class="slide cover">
-<img class="bg" src="img/cajas-arbol.jpg" alt=""><div class="shade"></div>
+<img class="bg" src="img/portada-regalo.png" alt=""><div class="shade"></div>
 {head(C,True)}
 <div class="cover-text">
   <p class="kick">Regala una receta</p>
@@ -69,7 +69,7 @@ body{background:#777;font-family:Archivo,Arial,"Noto Color Emoji",sans-serif}
 h1,h2{font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:1}
 /* cover */
 .cover{background:#460e20}
-.cover .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.cover .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 50%}
 .cover .shade{position:absolute;inset:0;background:radial-gradient(ellipse 80% 55% at 50% 50%,rgba(46,9,21,.86) 0%,rgba(46,9,21,.74) 55%,rgba(46,9,21,.58) 100%)}
 .cover .head{z-index:3}
 .cover-text{text-shadow:0 2px 18px rgba(30,5,12,.6);position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#f4ece4;z-index:2}
