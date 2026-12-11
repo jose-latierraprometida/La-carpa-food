@@ -37,9 +37,9 @@ slides.append(product('Para tu pareja','A fuego lento','Para encender sin prisa,
 slides.append(product('El regalo grande','Como agua para chocolate','Para darte el gusto, o dárselo a alguien.','como-agua-para-chocolate.webp',
   ['Satisfyer Pro 2 Gen 3 con app','Lubricante íntimo natural Elixir','Limpiador de juguetes de obsequio'],'$ 311.243','Envío gratis'))
 slides.append(f'''<section class="slide arrive">
-{head(W)}
+<img class="bg" src="img/cajas-arbol.jpg" alt=""><div class="shade"></div>
+{head(C)}
 <div class="tag">{BOW}Así llega</div>
-<div class="photo"><img src="img/caja-sello.jpg" alt=""></div>
 <div class="arrive-text">
   <h2>Nadie se entera.</h2>
   <p>Caja de repostería, sin marca por fuera.</p>
@@ -92,13 +92,15 @@ h1,h2{font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:1}
 .price b{font-stretch:115%;font-weight:900;font-size:58px;color:#460e20;white-space:nowrap}
 .note{background:#c0485a;color:#fff;border-radius:999px;padding:8px 18px;font-weight:700;font-size:21px;white-space:nowrap}
 /* arrive */
-.arrive{background:#f4ece4;color:#460e20}
-.arrive .photo{position:absolute;left:72px;right:72px;top:236px;height:700px;border-radius:28px;overflow:hidden}
-.arrive .photo img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
-.arrive-text{position:absolute;left:72px;right:72px;bottom:80px}
-.arrive h2{font-size:76px}
-.arrive p{margin-top:24px;font-size:32px;line-height:1.35;color:#4a2a30}
-.arrive p.hl{margin-top:10px;font-weight:700;color:#c0485a}
+.arrive{background:#1c0b08;color:#f4ece4}
+.arrive .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.arrive .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,8,10,.55) 0%,rgba(28,8,10,0) 22%,rgba(28,8,10,0) 50%,rgba(40,8,16,.88) 80%,rgba(40,8,16,.95) 100%)}
+.arrive .tag{z-index:2;background:#f4ece4;color:#460e20}
+.arrive .tag .bow{color:#460e20}
+.arrive-text{position:absolute;left:72px;right:72px;bottom:80px;z-index:2}
+.arrive h2{font-size:80px;color:#f4ece4}
+.arrive p{margin-top:24px;font-size:34px;line-height:1.35;color:#f4ece4}
+.arrive p.hl{margin-top:10px;font-weight:700;color:#ffc9cf}
 /* close */
 .close{background:#460e20 url(img/patron-vino.png) center/220px auto repeat;color:#f4ece4}
 .closebody{position:absolute;left:72px;right:72px;top:200px;bottom:200px;background:#460e20;border-radius:32px;padding:72px 64px;display:flex;flex-direction:column;justify-content:center;gap:56px;box-shadow:0 0 0 2px rgba(244,236,228,.15)}
