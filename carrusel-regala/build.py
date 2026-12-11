@@ -22,6 +22,7 @@ def product(tag,title,line,img,items,price,note=''):
 </section>'''
 slides=[]
 slides.append(f'''<section class="slide cover">
+<img class="bg" src="img/cajas-arbol.jpg" alt=""><div class="shade"></div>
 {head(C,True)}
 <div class="cover-text">
   <p class="kick">Regala una receta</p>
@@ -68,9 +69,10 @@ body{background:#777;font-family:Archivo,Arial,"Noto Color Emoji",sans-serif}
 h1,h2{font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:1}
 /* cover */
 .cover{background:#460e20}
-.cover::before{content:"";position:absolute;inset:0;background:url(img/patron-vino.png) center/260px auto repeat;opacity:.35}
-.cover::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(70,14,32,.95) 0%,rgba(70,14,32,.75) 45%,rgba(70,14,32,0) 85%)}
-.cover-text{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#f4ece4;z-index:2}
+.cover .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.cover .shade{position:absolute;inset:0;background:radial-gradient(ellipse 80% 55% at 50% 50%,rgba(46,9,21,.86) 0%,rgba(46,9,21,.74) 55%,rgba(46,9,21,.58) 100%)}
+.cover .head{z-index:3}
+.cover-text{text-shadow:0 2px 18px rgba(30,5,12,.6);position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#f4ece4;z-index:2}
 .kick{font-size:20px;letter-spacing:.42em;text-transform:uppercase;color:rgba(244,236,228,.7)}
 .cover h1{margin-top:40px;font-size:68px;font-weight:300;font-stretch:100%;text-transform:none;line-height:1.15;letter-spacing:-.01em}
 .sub{margin-top:30px;font-size:34px;font-style:italic;font-weight:300;color:rgba(244,236,228,.8)}
