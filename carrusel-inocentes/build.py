@@ -42,7 +42,9 @@ slides.append(f"""<section class="slide">{head()}
 <div class="card"><h1>Inocentadas<br>en la cama</h1><p>y tips para que no te pasen 😇</p></div>
 <div class="typing"><span></span><span></span><span></span></div>
 </div><div class="lab swipe">Desliza →</div></section>""")
+FR=['¡Inocentada! 😇','Ay, amiga… ¡inocentada! 🙈','¡Clásica inocentada! 😅']
 for i,(cat,mine,hers) in enumerate(DATA,1):
+    hers=[FR[(i-1)%3] if x=='Pásala por inocente 😇' else x for x in hers]
     m=45+i; t1=f'11:{m:02d} p. m.'; t2=f'11:{m+1:02d} p. m.'
     body=''.join(msg('me',x,t1) for x in mine)+''.join(msg('her',x,t2) for x in hers)
     slides.append(f"""<section class="slide">{head()}<div class="chat"><div class="day">Hoy</div>{body}</div>{foot(f'Inocentada #{i} · {cat}')}</section>""")
